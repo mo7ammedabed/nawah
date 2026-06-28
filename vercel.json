@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "cd nawah-dashboard && npm install",
+  "buildCommand": "cd nawah-dashboard && npm run build",
+  "outputDirectory": "nawah-dashboard/dist",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
